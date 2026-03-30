@@ -1,0 +1,9 @@
+{
+  "pack": {
+    "description": "Makes Husks and Parched drop sand blocks",
+    "pack_format": 94,
+    "min_format": 57,
+    "max_format": 101,
+    "supported_formats": [57, 101]
+  }
+}
